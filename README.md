@@ -1,7 +1,8 @@
 # Hola, soy Chris 👋
 
-Desarrollador **full-stack autodidacta** y estudiante de **Física** en la UNED. Llevo más de 6 años dirigiendo mi propio centro de estudios y, en paralelo, construyo y publico mis propios productos: una plataforma web, dos apps en Google Play y bots para directos.
+Desarrollador **full-stack autodidacta** y estudiante de **Física** en la UNED. Llevo más de 6 años dirigiendo mi propio centro de estudios y, en paralelo, construyo y publico mis propios productos: una banca online en Java, una plataforma web, dos apps en Google Play y bots para directos.
 
+- 🏦 He construido **[BancaLab](https://github.com/asciicave-lab/banca-online)**, una banca online con **Java 21 + Spring Boot**, API Gateway y Web Components.
 - 🌐 Creador de **[asciicave.com](https://asciicave.com)**, una plataforma de novelas web en español (web, PWA y app Android).
 - 📱 Dos apps publicadas en **Google Play**.
 - ⚙️ Me interesa sobre todo el **backend**, las **APIs** y la **automatización**.
@@ -11,14 +12,18 @@ Desarrollador **full-stack autodidacta** y estudiante de **Física** en la UNED.
 
 | Área | Herramientas |
 |---|---|
-| **Backend** | Python · FastAPI · SQLAlchemy · Alembic · Node.js · Express |
-| **Frontend** | JavaScript (sin frameworks) · HTML · CSS · PWA |
+| **Backend** | **Java 21 · Spring Boot · Spring Security · Spring Cloud Gateway · JPA/Hibernate** · Python · FastAPI · Node.js |
+| **Frontend** | JavaScript · TypeScript · Lit (Web Components) · HTML · CSS · PWA |
 | **Móvil** | Java · Android · Room |
-| **Datos** | PostgreSQL · Supabase · SQLite |
-| **Integración** | APIs REST · OAuth2 / JWT · Webhooks · WebSockets · **n8n** |
-| **Herramientas** | Git · GitHub · Netlify · pytest · Claude Code |
+| **Datos** | SQL · PostgreSQL · Flyway · Supabase · SQLite · SQLAlchemy · Alembic |
+| **Integración** | APIs REST · OpenAPI · OAuth2 / JWT · Webhooks · WebSockets · **n8n** |
+| **Calidad y DevOps** | JUnit · Mockito · Testcontainers · pytest · **Docker** · **GitHub Actions** |
+| **Herramientas** | Git · GitHub · Netlify · Claude Code |
 
 ## 🚀 Proyectos destacados
+
+### [BancaLab · Banca online con microservicios](https://github.com/asciicave-lab/banca-online) ![CI](https://github.com/asciicave-lab/banca-online/actions/workflows/ci.yml/badge.svg)
+Núcleo transaccional en **Java 21 + Spring Boot 4**: cuentas, movimientos y transferencias atómicas con bloqueo pesimista (sin carreras ni interbloqueos), idempotencia y límite diario. **API Gateway** con Spring Cloud Gateway (JWT, roles, limitación de peticiones, `X-Request-Id`) y frontend con **Web Components en Lit**. 82 tests (JUnit, Mockito, **Testcontainers** con PostgreSQL real), Flyway, OpenAPI, **Docker Compose** e integración continua con **GitHub Actions**.
 
 ### [AsciiCave](https://github.com/asciicave-lab/asciicave) · [asciicave.com](https://asciicave.com)
 Plataforma social para leer y escribir novelas web en español, hecha en solitario. Backend en **Supabase** (PostgreSQL con Row Level Security, triggers, Realtime), SPA en **JavaScript puro** con enrutado propio, funciones serverless en Netlify, SEO técnico y PWA. También está en [Google Play](https://play.google.com/store/apps/details?id=com.asciicave.twa).
@@ -34,8 +39,8 @@ Bots en **Node.js** que conectan directos de **TikTok** y **Twitch** (EventSub, 
 
 ## 📫 Contacto
 
-Las vías de contacto están en mi web, **[asciicave.com](https://asciicave.com)**. Estoy abierto a ofertas de desarrollo **backend / full-stack** y de **automatización**, en remoto o en la provincia de Cádiz.
+Las vías de contacto están en mi web, **[asciicave.com](https://asciicave.com)**. Estoy abierto a ofertas de desarrollo **Java / backend / full-stack** y de **automatización con IA**, en remoto o en la provincia de Cádiz.
 
 ---
 
-<sub>🇬🇧 Self-taught full-stack developer and Physics student. Python (FastAPI), JavaScript/Node.js, Android and n8n automation. Open to backend, full-stack and automation roles (remote or Cádiz, Spain).</sub>
+<sub>🇬🇧 Self-taught full-stack developer and Physics student. Java (Spring Boot), Python (FastAPI), JavaScript/TypeScript, Android and n8n automation. Open to Java, backend, full-stack and AI automation roles (remote or Cádiz, Spain).</sub>
